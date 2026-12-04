@@ -1,30 +1,5 @@
 [
   {
-    "id": "f02190461b4a",
-    "date": "25.11.2026",
-    "title": "Birthday Mortal Kombat Party",
-    "location": "Bus Station, Генделя 3а",
-    "address": "Bus Station, Генделя 3а",
-    "time": "",
-    "tags": [],
-    "short_description": "Bus Station в коллаборации с «Бит и Пиксель» делают тематический вечер с турниром по Mortal Kombat. Оригинальная Sega, кинескопный телевизор и честное пиксельное рубилово. Вспоминайте как делать комбо",
-    "full_description": "Bus Station в коллаборации с «Бит и Пиксель» делают тематический вечер с турниром по Mortal Kombat. Оригинальная Sega, кинескопный телевизор и честное пиксельное рубилово. Вспоминайте как делать комбо.\n\nМузыкальное фаталити - на виниле до самой ночи.\n\nВ этот вечер поздравляем и музыкального директора заведения Y. Flava.\n\nСальтухи только радибога на улице!",
-    "description_blocks": [
-      "Bus Station в коллаборации с «Бит и Пиксель» делают тематический вечер с турниром по Mortal Kombat. Оригинальная Sega, кинескопный телевизор и честное пиксельное рубилово. Вспоминайте как делать комбо.",
-      "Музыкальное фаталити - на виниле до самой ночи.",
-      "В этот вечер поздравляем и музыкального директора заведения Y. Flava.",
-      "Сальтухи только радибога на улице!"
-    ],
-    "contacts": "https://t.me/Bustation2/952",
-    "lat": 54.721737385132,
-    "lon": 20.496573271461,
-    "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/f02190461b4a.jpg",
-    "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/f02190461b4a.jpg",
-    "tg_message_id": 9269,
-    "is_active": true,
-    "manually_hidden": false
-  },
-  {
     "id": "894c80b87015",
     "date": "26.11.2026",
     "title": "17-й Фестиваль бразильского кино",

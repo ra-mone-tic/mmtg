@@ -612,6 +612,54 @@
     "manually_hidden": false
   },
   {
+    "id": "227ba6f8e8f6",
+    "date": "11.12.2026",
+    "title": "The Prodigy - Live Tribute Show",
+    "location": "Бастион Холл, Понарт, Судостроительная 6",
+    "address": "Бастион Холл, Понарт, Судостроительная 6",
+    "time": "22:00",
+    "tags": [],
+    "short_description": "В исполнении группы Raphael Délacroix. Атмосфера рейва и электро-панка.\n\nСтарт в 22:00",
+    "full_description": "В исполнении группы Raphael Délacroix. Атмосфера рейва и электро-панка.\n\nСтарт в 22:00",
+    "description_blocks": [
+      "В исполнении группы Raphael Délacroix. Атмосфера рейва и электро-панка.",
+      "Старт в 22:00"
+    ],
+    "contacts": "https://t.me/marilynmanson_tribute/44",
+    "lat": 54.6810802,
+    "lon": 20.4873679,
+    "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/227ba6f8e8f6.jpg",
+    "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/227ba6f8e8f6.jpg",
+    "tg_message_id": 9350,
+    "is_active": true,
+    "manually_hidden": false
+  },
+  {
+    "id": "437c633c7733",
+    "date": "11.12.2026",
+    "title": "«падал прошлогодний…»",
+    "location": "Грецкий, Озёрная 1а",
+    "address": "Грецкий, Озёрная 1а",
+    "time": "21:00",
+    "tags": [],
+    "short_description": "Празднуют День рождения режиссёра Александра Татарского, который подарил нам «пластилиновую ворону», «крылья, ноги и хвосты», «следствие ведут колобки» и веру в то, что из куска пластилина можно вылеп",
+    "full_description": "Празднуют День рождения режиссёра Александра Татарского, который подарил нам «пластилиновую ворону», «крылья, ноги и хвосты», «следствие ведут колобки» и веру в то, что из куска пластилина можно вылепить всё, что угодно.\n\nВ программе - мастер-класс по пластилиновой анимации от художницы Кати Осколковой и её же DJ-сет. Анонсирован плейлист из Гладкова, Рыбникова, Radiohead, грустных инди-хитов нулевых и саундтреков из мультфильмов. Всё, чтобы вы могли красиво уронить слезу в бокал.\n\nСтарт в 21:00\nНа мк нужно записываться заранее.",
+    "description_blocks": [
+      "Празднуют День рождения режиссёра Александра Татарского, который подарил нам «пластилиновую ворону», «крылья, ноги и хвосты», «следствие ведут колобки» и веру в то, что из куска пластилина можно вылепить всё, что угодно.",
+      "В программе - мастер-класс по пластилиновой анимации от художницы Кати Осколковой и её же DJ-сет. Анонсирован плейлист из Гладкова, Рыбникова, Radiohead, грустных инди-хитов нулевых и саундтреков из мультфильмов. Всё, чтобы вы могли красиво уронить слезу в бокал.",
+      "Старт в 21:00",
+      "На мк нужно записываться заранее."
+    ],
+    "contacts": "https://www.instagram.com/share/_15R7KWjc",
+    "lat": 54.7359499,
+    "lon": 20.5089976,
+    "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/437c633c7733.jpg",
+    "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/437c633c7733.jpg",
+    "tg_message_id": 9348,
+    "is_active": true,
+    "manually_hidden": false
+  },
+  {
     "id": "66c9aa920bf7",
     "date": "11.12.2026",
     "title": "МЕСТУ СИЛЫ 11 лет🎉",
@@ -654,6 +702,32 @@
     "manually_hidden": false
   },
   {
+    "id": "c5b5d305ac75",
+    "date": "12.12.2026",
+    "title": "GARAZHKA",
+    "location": "Черняховского 14а",
+    "address": "Черняховского 14а",
+    "time": "12:00",
+    "tags": [
+      "Бесплатно"
+    ],
+    "short_description": "Новогодняя сессия фестиваля осознанного потребления. Анонсировали большой маркет с подарками для себя и близких, гаражную распродажу, своп, бесплатные мастер-классы, пункт сортировки отходов, настольн",
+    "full_description": "Новогодняя сессия фестиваля осознанного потребления. Анонсировали большой маркет с подарками для себя и близких, гаражную распродажу, своп, бесплатные мастер-классы, пункт сортировки отходов, настольные игры и др.\n\nСтарт в 12:00\nВход свободный",
+    "description_blocks": [
+      "Новогодняя сессия фестиваля осознанного потребления. Анонсировали большой маркет с подарками для себя и близких, гаражную распродажу, своп, бесплатные мастер-классы, пункт сортировки отходов, настольные игры и др.",
+      "Старт в 12:00",
+      "Вход свободный"
+    ],
+    "contacts": "https://t.me/garazhka_kld",
+    "lat": 54.6527181,
+    "lon": 21.8186656,
+    "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/c5b5d305ac75.jpg",
+    "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/c5b5d305ac75.jpg",
+    "tg_message_id": 9352,
+    "is_active": true,
+    "manually_hidden": false
+  },
+  {
     "id": "3b02b336520e",
     "date": "12.12.2026",
     "title": "За минуту до праздника",
@@ -677,6 +751,31 @@
     "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/3b02b336520e.jpg",
     "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/3b02b336520e.jpg",
     "tg_message_id": 9344,
+    "is_active": true,
+    "manually_hidden": false
+  },
+  {
+    "id": "61951ce915cb",
+    "date": "12.12.2026",
+    "title": "Линда",
+    "location": "Вагонка, Станочная 12",
+    "address": "Вагонка, Станочная 12",
+    "time": "20:00",
+    "tags": [
+      "Концерт"
+    ],
+    "short_description": "Большой сольный концерт в Калининграде. Будут исполнены как песни с последних альбомов, так и, конечно же, любимые хиты из всего творческого пути.\n\nСтарт в 20:00",
+    "full_description": "Большой сольный концерт в Калининграде. Будут исполнены как песни с последних альбомов, так и, конечно же, любимые хиты из всего творческого пути.\n\nСтарт в 20:00",
+    "description_blocks": [
+      "Большой сольный концерт в Калининграде. Будут исполнены как песни с последних альбомов, так и, конечно же, любимые хиты из всего творческого пути.",
+      "Старт в 20:00"
+    ],
+    "contacts": "https://kgd.kassir.ru/koncert/linda?ysclid=mxf1zdz2d1787528542",
+    "lat": 54.7117416,
+    "lon": 20.453348,
+    "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/61951ce915cb.jpg",
+    "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/61951ce915cb.jpg",
+    "tg_message_id": 9351,
     "is_active": true,
     "manually_hidden": false
   },
@@ -719,6 +818,32 @@
     "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/66c9aa920bf7.jpg",
     "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/66c9aa920bf7.jpg",
     "tg_message_id": 9343,
+    "is_active": true,
+    "manually_hidden": false
+  },
+  {
+    "id": "aad8d26aef4a",
+    "date": "13.12.2026",
+    "title": "GARAZHKA",
+    "location": "Черняховского 14а",
+    "address": "Черняховского 14а",
+    "time": "12:00",
+    "tags": [
+      "Бесплатно"
+    ],
+    "short_description": "Новогодняя сессия фестиваля осознанного потребления. Анонсировали большой маркет с подарками для себя и близких, гаражную распродажу, своп, бесплатные мастер-классы, пункт сортировки отходов, настольн",
+    "full_description": "Новогодняя сессия фестиваля осознанного потребления. Анонсировали большой маркет с подарками для себя и близких, гаражную распродажу, своп, бесплатные мастер-классы, пункт сортировки отходов, настольные игры и др.\n\nСтарт в 12:00\nВход свободный",
+    "description_blocks": [
+      "Новогодняя сессия фестиваля осознанного потребления. Анонсировали большой маркет с подарками для себя и близких, гаражную распродажу, своп, бесплатные мастер-классы, пункт сортировки отходов, настольные игры и др.",
+      "Старт в 12:00",
+      "Вход свободный"
+    ],
+    "contacts": "https://t.me/garazhka_kld",
+    "lat": 54.6527181,
+    "lon": 21.8186656,
+    "imageUrl": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/c5b5d305ac75.jpg",
+    "image_url": "https://mefppvaqkzldnljsmqrd.supabase.co/storage/v1/object/public/event-images/c5b5d305ac75.jpg",
+    "tg_message_id": 9352,
     "is_active": true,
     "manually_hidden": false
   },
